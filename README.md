@@ -1,9 +1,13 @@
+<div align="center">
+
 > 🔴 🟡 🟢 `readme.md`
 > `// profile`
 
 # SILVA, Francisco
 
 **IA, Dados e Estratégia de Inovação**
+
+</div>
 
 ---
 
@@ -17,19 +21,19 @@ Graduando em Engenharia de Software e desenvolvedor fullstack desde os 14 anos. 
 
 ### Vórtex AI
 
-Startup de Consultoria e Automação (TRL 3) — Agentes de IA para organizações e profissionais liberais.
+Startup de Consultoria e Automação (TRL 3). Agentes de IA para organizações e profissionais liberais.
 
 > `stack: [Python, GCP, LLMs]`
 
 ### RFP-Analyzer Enterprise
 
-Arquitetura de Inteligência de Mercado — Análise automatizada de editais e licitações públicas.
+Arquitetura de Inteligência de Mercado. Análise automatizada de editais e licitações públicas.
 
 > `stack: [Python, GCP, Vertex AI, Gemini]`
 
 ### Nexus AI (POC)
 
-Agente Inteligente para Gestão da Inovação — Automação de processos em hubs de inovação e P&D.
+Agente Inteligente para Gestão da Inovação. Automação de processos em hubs de inovação e P&D.
 
 > `stack: [Python, Agentic Workflows, LLM APIs]`
 
@@ -49,16 +53,15 @@ Modelagem estatística para compreender o impacto da IA no setor industrial.
 
 ## 🏆 Certificações
 
-![Certificações Internacionais do Google Cloud, Terraform, Cisco e outros]
+Certificações internacionais do Google Cloud, Terraform, Cisco e outros.
+
 <img width="2423" height="1032" alt="Cópia de Cópia de Certificações Internacionais em TI" src="https://github.com/user-attachments/assets/3b3af8d4-92e1-4ed6-b1f8-ab5fcde4914f" />
 
 ---
 
 ## 📫 Contato
 
-```bash
-$ open https://www.vortexaiconsultoria.com
-$ curl linkedin.com/in/ayslanregino
-$ mail contato@vortexaiconsultoria.com
-$ msg +55 85 98221-2212
-```
+- Site: [vortexaiconsultoria.com](https://www.vortexaiconsultoria.com)
+- LinkedIn: [ayslanregino](https://linkedin.com/in/ayslanregino)
+- E-mail: [contato@vortexaiconsultoria.com](mailto:contato@vortexaiconsultoria.com)
+- Telefone: +55 85 98221-2212
