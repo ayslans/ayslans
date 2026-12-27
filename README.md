@@ -47,6 +47,21 @@ Atuei como bolsista na equipe de desenvolvimento, ao longo de 2026. Fui respons�
 
 <sub>O código deste projeto não está publicado no GitHub.</sub>
 
+## 🔐 Também em destaque: Ocr-Explorer
+
+**API que transcreve documentos médicos em PDF, protege os dados pessoais e devolve o resultado cifrado.** Tem a LGPD e a ISO/IEC 27004 como referências de projeto.
+
+- **Transcrição com IA:** um modelo da OpenAI converte o PDF em texto, e a API indica os trechos que pedem conferência humana.
+- **Proteção de dados:** nomes, CPF, RG e Cartão SUS viram pseudônimos. E-mail, telefone e endereço são ocultados.
+- **Segurança:** acesso por token JWT, resposta cifrada, retenção limitada e trilha de auditoria.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+**[Ver o código no GitHub](https://github.com/ayslans/Ocr-Explorer)**
+
 ## 🛠️ Tecnologias que uso
 
 <p>
