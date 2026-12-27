@@ -14,9 +14,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayslanregino"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:contato@vortexaiconsultoria.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge" alt="E-mail" /></a>
-  <a href="https://www.vortexaiconsultoria.com"><img src="https://img.shields.io/badge/V%C3%B3rtex_IA-5B2EFF?style=for-the-badge" alt="Site da Vórtex IA" /></a>
+  <a href="https://www.linkedin.com/in/ayslanregino"><img src="assets/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:contato@vortexaiconsultoria.com"><img src="assets/email.svg" alt="E-mail" /></a>
+  <a href="https://www.vortexaiconsultoria.com"><img src="assets/vortex-ia.svg" alt="Site da Vórtex IA" /></a>
 </p>
 
 ## ⭐ Projeto em destaque: Nexus IA
