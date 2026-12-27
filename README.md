@@ -1,64 +1,76 @@
-> 🔴 🟡 🟢 `readme.md`
-> `// profile`
+<h1 align="center">Oi, eu sou o Ayslan 👋</h1>
 
-# SILVA, Francisco
+<p align="center">
+  Desenvolvedor de software com foco em <strong>IA aplicada</strong>, <strong>dados</strong> e <strong>aplicações web</strong>.<br />
+  Construo fluxos de dados, APIs e agentes de IA com Python, TypeScript e PostgreSQL.<br />
+  Fundador da Vórtex IA, uno a visão de negócio da Administração à prática da Engenharia de Software.
+</p>
 
-**IA, Dados e Estratégia de Inovação**
+<p align="center">
+  🎓 <strong>Mestrado Acadêmico em Administração</strong>, Universidade Estadual do Ceará, UECE (em formação)<br />
+  🎓 <strong>Engenharia de Software</strong>, Estácio (em formação)<br />
+  🎓 <strong>Especialização em Banco de Dados</strong>, Centro Universitário INTA, UNINTA (em formação)<br />
+  🎓 <strong>Administração</strong>, Universidade Estadual Vale do Acaraú, UVA
+</p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayslanregino"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:contato@vortexaiconsultoria.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge" alt="E-mail" /></a>
+  <a href="https://www.vortexaiconsultoria.com"><img src="https://img.shields.io/badge/V%C3%B3rtex_IA-5B2EFF?style=for-the-badge" alt="Site da Vórtex IA" /></a>
+</p>
 
-## 📖 Sobre Mim
+## ⭐ Projeto em destaque: Nexus IA
 
-Graduando em Engenharia de Software e desenvolvedor fullstack desde os 14 anos. Bacharelado em Administração (UVA), Mestrando em Administração (UECE), aprovado para Executive Management na Bayswater College London (UK) pela IBS Americas/USP.
+**Dois agentes de IA para a gestão de editais de fomento à inovação, entregues ao Instituto Atlântico.**
 
----
+| Agente | Função |
+| :--- | :--- |
+| 🔎 **Schum** | Avalia projetos de fomento. |
+| ✍️ **Peter** | Adequa propostas de projetos aos editais de fomento à inovação. |
 
-## 🚀 Projetos em Destaque
+Atuei como bolsista na equipe de desenvolvimento, ao longo de 2026. Fui responsável pelos fluxos de dados em **Python** com **Apache Airflow** e contribuí com o backend dos agentes.
 
-### Vórtex AI
+- **Fluxos de dados:** DAGs que coletam documentos de editais, dividem o texto, geram embeddings e carregam tudo no PostgreSQL com pgvector.
+- **Busca com IA (RAG):** base vetorial que permite aos agentes consultar os documentos pelo contexto.
+- **Chat assíncrono:** respostas geradas em segundo plano com Apache Kafka, com novas tentativas automáticas.
+- **Confiabilidade e privacidade:** requisições sem duplicidade, isolamento de dados por usuário e testes de integração em PostgreSQL.
 
-Startup de Consultoria e Automação (TRL 3) — Agentes de IA para organizações e profissionais liberais.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-5B2EFF?style=flat-square)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-> `stack: [Python, GCP, LLMs]`
+<sub>O código deste projeto não está publicado no GitHub.</sub>
 
-### RFP-Analyzer Enterprise
+## 🛠️ Tecnologias que uso
 
-Arquitetura de Inteligência de Mercado — Análise automatizada de editais e licitações públicas.
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="40" height="40" alt="Next.js" title="Next.js" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg" width="40" height="40" alt="Apache Airflow" title="Apache Airflow" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="pandas" title="pandas" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" alt="Docker" title="Docker" />
+</p>
 
-> `stack: [Python, GCP, Vertex AI, Gemini]`
+## 🚀 Projetos no GitHub
 
-### Nexus AI (POC)
+| Projeto | O que faz | Tecnologias |
+| :--- | :--- | :--- |
+| **[CriarCE · Jornada Hard](https://github.com/ayslans/criarce-plano-de-negocios)**<br />[Abrir protótipo](https://ayslans.github.io/criarce-plano-de-negocios/) | Guia startups de hardware da ideia ao DemoDay, com plano de negócios, mentoria e sugestões de IA. | Next.js, TypeScript, FastAPI, PostgreSQL |
+| **[Alet](https://github.com/ayslans/alet-ai)**<br />[Abrir protótipo](https://alet-ai.netlify.app) | Plataforma RAG com busca híbrida e agente, base de um copiloto de escrita científica em LaTeX. | FastAPI, LangGraph, Airflow, pgvector |
+| **[Risco de condições crônicas no SUS](https://github.com/ayslans/sus-chronic-acsc-risk-stratification)** | Analisa e prevê o risco de condições crônicas nos 5.570 municípios brasileiros. | Python, DuckDB, GeoPandas, LightGBM |
+| **[Triagem de vulnerabilidades](https://github.com/ayslans/vtx-vuln-triage-ai)** | Prioriza vulnerabilidades por risco real e gera um boletim executivo com apoio de IA. | Python, Pydantic, Trivy, OpenAI API |
 
-Agente Inteligente para Gestão da Inovação — Automação de processos em hubs de inovação e P&D.
+## 📫 Vamos conversar
 
-> `stack: [Python, Agentic Workflows, LLM APIs]`
-
-### Análise Setorial
-
-Modelagem estatística para compreender o impacto da IA no setor industrial.
-
-> `stack: [TypeScript, R, Python, Bibliometrix]`
-
----
-
-## 🛠️ Tech Stack
-
-`Python` | `R` | `TypeScript` | `GCP` | `Vertex AI` | `BigQuery` | `Power BI` | `NLP` | `Deep Learning` | `Web Scraping`
-
----
-
-## 🏆 Certificações
-
-![Certificações Internacionais do Google Cloud, Terraform, Cisco e outros]
-<img width="2423" height="1032" alt="Cópia de Cópia de Certificações Internacionais em TI" src="https://github.com/user-attachments/assets/3b3af8d4-92e1-4ed6-b1f8-ab5fcde4914f" />
-
----
-
-## 📫 Contato
-
-```bash
-$ open https://www.vortexaiconsultoria.com
-$ curl linkedin.com/in/ayslanregino
-$ mail contato@vortexaiconsultoria.com
-$ msg +55 85 98221-2212
-```
+Vamos trocar ideias sobre software, dados e IA. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/ayslanregino) ou por [e-mail](mailto:contato@vortexaiconsultoria.com).
